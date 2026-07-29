@@ -33,7 +33,7 @@ app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 
 ALLOWED_ORIGINS = os.environ.get(
-    "ALLOWED_ORIGINS", "https://www.willmondal.com"
+    "ALLOWED_ORIGINS", "https://www.willmondal.com,http://localhost:3000"
 ).split(",")
 
 app.add_middleware(
